@@ -1,0 +1,11 @@
+De grenswaarden 10 en 20 vroegen extra aandacht, 
+omdat je moet bepalen bij welk level die scores horen. 
+Ik heb 10 bij Gevorderde en 20 ook bij Gevorderde geplaatst.
+De volgorde van de if/else-voorwaarden is belangrijk, 
+omdat JavaScript stopt bij de eerste voorwaarde die klopt. 
+Als de bereiken overlappen of verkeerd zijn geordend,
+kan een score bij het verkeerde level terechtkomen. 
+Ik controleer eerst of de invoer leeg is.
+Daarna zet ik de invoer om naar een getal en controleer ik met Number.isFinite() of dat gelukt is.
+Dat moet gebeuren voordat ik de score met de grenzen vergelijk, 
+anders kunnen lege invoer of tekst onverwachte resultaten geven.

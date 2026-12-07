@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boodschappen bestellen</title>
+</head>
+<body>
+  <h1>Boodschappen bestellen</h1>
+
+  <h2>Prijslijst</h2>
+  <ul>
+    <li>Brood — €2.50</li>
+    <li>Melk — €1.80</li>
+    <li>Appels — €3.00</li>
+    <li>Rijst — €2.20</li>
+    <li>Kaas — €4.50</li>
+  </ul>
+
+  <h2>Product toevoegen</h2>
+  <label for="productNaam">Productnaam:</label>
+  <input id="productNaam" type="text">
+
+  <label for="productPrijs">Prijs (€):</label>
+  <input id="productPrijs" type="number" min="0.01" step="0.01">
+
+  <button onclick="voegToe()">Voeg toe</button>
+
+  <h2>Winkelwagen</h2>
+  <ul id="winkelwagen"></ul>
+
+  <button onclick="totaalPrijs()">Bereken Totaal</button>
+  <button onclick="wisWinkelwagen()">Wis winkelwagen</button>
+
+  <p id="totaalBedrag"></p>
+  <script src="script.js" defer></script>
+</body>
+</html>

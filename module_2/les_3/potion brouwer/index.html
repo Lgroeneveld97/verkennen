@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toverdrankbrouwer</title>
+</head>
+<body>
+  <h1>Toverdrankbrouwer</h1>
+
+  <label for="wizardName">Naam van de tovenaar:</label>
+  <input id="wizardName" type="text">
+
+  <br><br>
+
+  <label for="magicNumber">Getal:</label>
+  <input id="magicNumber" type="number">
+
+  <br><br>
+
+  <label>
+    <input id="moonflower" type="checkbox">
+    Maanbloem toevoegen
+  </label>
+
+  <br><br>
+
+  <button type="button" onclick="brew()">Brouw drankje</button>
+
+  <p id="result"></p>
+  <script src="potion.js" defer></script>
+</body>
+</html>
